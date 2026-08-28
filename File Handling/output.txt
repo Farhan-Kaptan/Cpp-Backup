@@ -1,0 +1,11 @@
+3093
+3728
+3782
+38273
+48928
+364836
+387836
+Maximum Value = 387836
+Minimum Value = 3093
+Sum of all values = 850476
+Average = 121497
