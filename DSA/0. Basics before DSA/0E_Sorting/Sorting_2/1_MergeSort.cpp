@@ -56,7 +56,7 @@ void MergeSort(vector<int> &vec, int low, int high)
     if (low >= high)
         return;
 
-    int mid = low + (high - low) / 2; // Prevents potential integer overflow
+    int mid = (low + high) / 2; // Prevents potential integer overflow
 
     MergeSort(vec, low, mid);       // Sort left half
     MergeSort(vec, mid + 1, high);   // Sort right half
