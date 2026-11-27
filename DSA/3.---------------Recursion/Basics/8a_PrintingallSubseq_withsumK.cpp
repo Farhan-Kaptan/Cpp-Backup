@@ -7,8 +7,11 @@ void Print_subarr(vector<int> &arr, vector<int> ls, int k, int i = 0, int sum = 
     if(i >= arr.size())
     {
         if(sum == k) 
+        {
             for(int j = 0; j < ls.size(); j++) 
-                cout << ls[j];
+                cout << ls[j] << " ";
+            cout << endl;
+        }
         return;
     }
     sum += arr[i];
